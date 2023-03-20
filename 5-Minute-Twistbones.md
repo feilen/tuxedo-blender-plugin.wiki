@@ -13,7 +13,7 @@ _This guide is exhaustive about the steps needed, but it really shouldn't take y
 
 ### Step one: Blender
 
-With CATS, creating twistbones is pretty much instant. Simply select your armature:
+With Tuxedo, creating twistbones is pretty much instant. Simply select your armature:
 
 ![](assets/markdown-img-paste-20220124224243925.png)
 
